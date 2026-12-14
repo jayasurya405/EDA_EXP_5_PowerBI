@@ -1,7 +1,7 @@
 # Lab Experiment 5: Time Series Analysis for Sales Data using Power BI
 
-### NAME : SARFARAZ I
-### REGISTER NUMBER : 212225230252
+### NAME : JAYA SURYA R
+### REGISTER NUMBER : 212225230114
 
 ## Aim :
 
